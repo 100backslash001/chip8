@@ -6,6 +6,12 @@ This project focuses on correctness, timing accuracy, and clean low-level archit
 
 ---
 
+## Screenshot
+
+![Space Invaders](docs/screenshots/example.png "Space Invaders")
+
+---
+
 ## Features
 
 * Complete CHIP-8 instruction set implementation
@@ -46,7 +52,6 @@ This separation mirrors the original CHIP-8 virtual hardware.
 ├── include/        # Public headers
 ├── src/            # Implementation
 ├── roms/           # Sample ROMs
-├── CMakeLists.txt
 ├── Makefile
 ```
 
@@ -85,14 +90,6 @@ brew install sdl2
 
 ```
 make
-```
-
-### Using CMake
-
-```
-cmake -S . -B build
-cmake --build build/
-cd build/
 ```
 
 ---
